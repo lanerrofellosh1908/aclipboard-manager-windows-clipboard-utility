@@ -1,0 +1,1 @@
+# aclipboard-manager-windows-clipboard-utility
